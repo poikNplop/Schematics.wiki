@@ -1,0 +1,4 @@
+Welcome to the Schematics wiki!
+First thing is see the example program by typing (assuming you have installed it):
+import schematics as sch
+sch.Print_Example()
